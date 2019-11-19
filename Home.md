@@ -1,11 +1,13 @@
 Welcome to the DynamicBulwarks wiki!
 
 ABOUT:
+
 You start in a random town with no equipment and have to quickly find a weapon and other loot to defend yourself against ever increasingly difficult waves of enemies. Killing enemies will earn you points that you can use to purchase structures and other supports to build and defend your Bulwark and survive the unending hordes of hostiles.
 
 Visit our Discord server: https://discord.gg/fEbp7zH
 
 Other Maps:
+
 Altis
 Stratis
 Malden 2035
@@ -20,6 +22,7 @@ Dynamic Bulwarks: Cold War (Global Mobilization DLC units and equipment only)
 Dynamic Bulwarks: Zombies
 
 Community Ports (Likely using older versions of the mission and may be missing some features):
+
 ACE- & TFAR-Version by "Hi, I'm Ben!"
 There is Only War Mod (Warhammer 40k) port by TAUXV9
 Military Surplus (With more build options) by Sith Deciever
@@ -27,6 +30,7 @@ Dynamic Bulwarks Extended (Takistan) by KillerStudio
 WW2 (IFA3) by Tiwaz
 
 FEATURES:
+
 Horde / Survival Mode - Waves of enemies that get harder as you go starting at infantry armed with pistols and ending in Armored Vehicles (number of waves configurable in Mission Parameters)
 Base Building - Build your own defences by purchasing structures at the Bulwark box
 Looting - Almost every item in the game can be found as random loot that rewards the player for exploring buildings and leaving the safety of the Bulwark
@@ -46,6 +50,7 @@ Zeus - Server admin has access to Zeus
 A Table - Enjoy
 
 SUPPORTS:
+
 (TO USE SUPPORTS PRESS 0 THEN 8 AND SELECT FROM THE MENU)
 Recon UAV - Shows All hostiles on the map until shot down
 Paratroopers - AI Reinforcements
@@ -58,12 +63,14 @@ Emergency Teleport - Teleports you back to the Bulwark Box but it's unstable and
 Mind Control Gas - Units that enter the gas will join your team! That's good! But the gas is fatal and the units die at the end of the wave.... That's bad.
 
 UNIQUE LOOT:
+
 Loot Drone - Find the purple drone box to reveal all the loot on the map
 Cash Money - Finding the pile of cash gives you points based on the kill points multiplier (default 5000).
 Satellite Dish - Unlocks the Support Menu at the Bulwark Box and rewards you with Points! One will spawn each wave until found.
 Spin Box - Definitely not a ripoff of another Zombie game... If you find the box you can spin it for random weapons, for a price of course.
 
 OTHER STUFF:
+
 Medkits are Extra Lives - If you have a Medkit on you, you will get back up if you get knocked unconscious. This will consume the Medkit (doesn't work if executed). So don't be afraid to play solo with no one to revive you! If you place 15 FAKs in the Bulwark Box they will be converted into a Medikit.
 
 Single player - Currently optimized for Dedicated Servers but works in Local Multiplayer. Just host a LAN Multiplayer session to play single player.
@@ -81,6 +88,7 @@ Link to Mission File on GitHub:
 https://github.com/Omnomios/DynamicBulwarks/releases
 
 BUGS:
+
 This mission has been far more successful than we could have imagined! We're working hard to squash bugs asap. More info on known bugs can be found on our GitHub and all feedback on bugs, enjoyment, suggestions, and side effects of experimental stimpacks is welcome! To make our lives easier, please submit bugs, etc here: https://github.com/Omnomios/DynamicBulwarks/issues
 
 
